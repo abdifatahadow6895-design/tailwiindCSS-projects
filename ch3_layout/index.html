@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tailwind Semantic Layout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-600 text-white p-4">
+    <h1 class="text-2xl font-bold">My Website</h1>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="bg-blue-500 text-white p-3 flex gap-4">
+    <a href="#" class="hover:underline">Home</a>
+    <a href="#" class="hover:underline">About</a>
+    <a href="#" class="hover:underline">Contact</a>
+  </nav>
+
+  <!-- Main Layout -->
+  <main class="max-w-6xl mx-auto p-4 grid grid-cols-1 md:grid-cols-3 gap-4">
+
+    <!-- Content Section -->
+    <section class="md:col-span-2 space-y-4">
+      
+      <!-- Article 1 -->
+      <article class="bg-white p-4 rounded shadow">
+        <h2 class="text-xl font-semibold mb-2">Article One</h2>
+        <p>This is the first article. Tailwind makes styling easy.</p>
+      </article>
+
+      <!-- Article 2 -->
+      <article class="bg-white p-4 rounded shadow border-l-4 border-blue-500">
+        <h2 class="text-xl font-semibold mb-2">Article Two</h2>
+        <p>This article has a left border highlight.</p>
+      </article>
+
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="bg-gray-200 p-4 rounded">
+      <h3 class="text-lg font-semibold mb-2">Sidebar</h3>
+      <ul class="space-y-2">
+        <li class="bg-white p-2 rounded shadow">Item 1</li>
+        <li class="bg-white p-2 rounded shadow">Item 2</li>
+        <li class="bg-white p-2 rounded shadow">Item 3</li>
+      </ul>
+    </aside>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center p-4 mt-4">
+    <p>&copy; 2026 My Website</p>
+  </footer>
+
+</body>
+</html>
